@@ -96,7 +96,7 @@
     "skills.lang.pt": { en: "Portuguese" },
     "skills.lang.pt.level": { en: "native" },
     "skills.lang.en": { en: "English" },
-    "skills.lang.en.level": { en: "work / bilingual site" },
+    "skills.lang.en.level": { en: "fluent" },
     "resume.edu.badge.degree": { en: "Primary degree" },
     "resume.edu.badge.mobility": { en: "Mobility" },
     "skills.csharp.body": {
