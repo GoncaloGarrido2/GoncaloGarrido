@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>GMine · caso · Gonçalo Garrido</title>
+  <meta name="description" content="GMine: jogo voxel em C++ com OpenGL e SDL2. Case study de Gonçalo Garrido.">
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link rel="canonical" href="https://goncalogarrido2.github.io/GoncaloGarrido/case-gmine.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="pt_PT">
+  <meta property="og:title" content="GMine · caso · Gonçalo Garrido">
+  <meta property="og:description" content="Jogo voxel em C++ com OpenGL e SDL2">
+  <meta property="og:url" content="https://goncalogarrido2.github.io/GoncaloGarrido/case-gmine.html">
+  <meta property="og:image" content="https://goncalogarrido2.github.io/GoncaloGarrido/assets/img/portfolio/gmine/gmine-1.png">
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/custom-styles.css" rel="stylesheet">
+
+  <link href="assets/css/brand.css?v=5" rel="stylesheet">
+  <link href="assets/css/ui-fix.css?v=5" rel="stylesheet">
+<style id="theme-ink-critical">
+    /* Ink base, atmosphere via design50 (loaded after this block) */
+    html, body { background:#070b14; color:#e9eef6; }
+    .recog-item img, .recognition-primary img {
+      background:#0f1624;
+      object-fit:contain;
+      max-height:220px;
+      width:100%;
+      padding:8px;
+    }
+    .section-title h2, .recog-item h3, .page-title h1, .about .content h2 {
+      color:#fff !important;
+      -webkit-text-fill-color:#fff !important;
+      background:none !important;
+    }
+    html:not(.aos-ready) [data-aos] { opacity:1 !important; transform:none !important; }
+  </style>
+  <link href="assets/css/design50.css?v=21" rel="stylesheet">
+  <link href="assets/css/ux-fix.css?v=11" rel="stylesheet">
+
+</head>
+<body class="case-page">
+<!-- SITE_HEADER_START -->
+<header id="header" class="header d-flex align-items-center fixed-top">
+  <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+    <a href="index.html" class="logo d-flex align-items-center">
+      <h1 class="sitename">Gonçalo Garrido</h1>
+    </a>
+    <nav id="navmenu" class="navmenu" aria-label="Principal">
+      <ul>
+        <li><a href="index.html" data-i18n="nav.home">Início</a></li>
+        <li><a href="about.html" data-i18n="nav.about">Sobre</a></li>
+        <li><a href="resume.html" data-i18n="nav.resume">Currículo</a></li>
+        <li><a href="portfolio.html" class="active" data-i18n="nav.portfolio">Portfólio</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contactos</a></li>
+      </ul>
+      <i class="mobile-nav-toggle d-xl-none bi bi-list" aria-label="Abrir menu"></i>
+    </nav>
+  </div>
+</header>
+<!-- SITE_HEADER_END -->
+
+<main class="main">
+  <div class="page-title" data-aos="fade">
+    <div class="heading">
+      <div class="container">
+        <div class="row d-flex justify-content-center text-center">
+          <div class="col-lg-8">
+            <p class="case-kicker" data-i18n="case.kicker">Caso de estudo</p>
+            <h1 data-i18n="case.gmine.title">GMine</h1>
+            <p class="mb-0" data-i18n="case.gmine.tagline">Jogo voxel em C++ com OpenGL e SDL2</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <div class="container">
+        <ol>
+          <li><a href="index.html" data-i18n="nav.home">Início</a></li>
+          <li><a href="portfolio.html" data-i18n="nav.portfolio">Portfólio</a></li>
+          <li class="current">GMine</li>
+        </ol>
+      </div>
+    </nav>
+  </div>
+
+  <section class="case-study section">
+    <div class="container" data-aos="fade-up">
+      <div class="row gy-5 align-items-start">
+        <div class="col-lg-5">
+          <figure class="case-media">
+            <picture>
+              <source srcset="assets/img/portfolio/gmine/gmine-1.webp" type="image/webp">
+              <img src="assets/img/portfolio/gmine/gmine-1.png" alt="Captura do jogo voxel GMine em fullscreen" class="img-fluid" loading="eager" width="1280" height="800">
+            </picture>
+          </figure>
+          <div class="case-links">
+            <span class="case-link" data-i18n="case.gmine.repo">Repositório privado</span>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <article class="case-body">
+            <p class="case-about" data-i18n="case.gmine.about">GMine é um jogo voxel em C++ inspirado em sandboxes de blocos. No tip actual há menu (singleplayer/multiplayer/opções), mundo procedural em chunks com persistência em disco, modos creative e survival, inventário e baús, crafting (2×2 e mesa 3×3) e fornalha, chat com comandos (/give, /tp, /time, /gamemode, entre outros), ciclo dia/noite e mobs em billboard. O render activo é OpenGL 4.x; SDL2 trata da janela e do input (incluindo fullscreen com F11). Há um bootstrap Vulkan experimental que ainda não renderiza o jogo.</p>
+            <div class="case-stack">
+              <h2 data-i18n="case.tech">Tecnologias utilizadas</h2>
+              <p class="case-tech" data-i18n="case.gmine.tech">C++ · OpenGL · SDL2 · GLAD · GLM · stb_image · SimplexNoise</p>
+            </div>
+            <p class="case-outro" data-i18n="case.gmine.outro">Projecto pessoal em desenvolvimento. O código fica num repositório privado. As capturas abaixo foram feitas em fullscreen (F11) a partir do tip corrido nesta VM.</p>
+          </article>
+
+          <nav class="case-nav" aria-label="Outros cases">
+            <a class="case-link" href="case-delty.html">Delty</a>
+            <a class="case-link" href="case-2s.html">2S</a>
+            <a class="case-link" href="case-smile.html">Smile</a>
+            <a class="case-link" href="case-papos.html">Papos</a>
+            <a class="case-link" href="case-focus-launcher.html">Focus</a>
+            <a class="case-link" href="case-glutenfree.html">GlutenFree</a>
+            <a class="case-link" href="case-bookly.html">Bookly</a>
+            <a class="case-link" href="case-gmine.html" aria-current="page">GMine</a>
+            <a class="case-link" href="case-pocketcards.html">PocketCards</a>
+            <a class="case-link" href="case-sushistack.html">Sushi Stack</a>
+            <a class="case-link" href="portfolio.html" data-i18n="case.back">Voltar ao portfólio</a>
+          </nav>
+        </div>
+
+        <div class="case-gallery" data-aos="fade-up">
+          <h2 class="case-gallery-title" data-i18n="case.gmine.gallery">Capturas do jogo (fullscreen)</h2>
+          <div class="case-gallery-grid">
+            <figure class="case-gallery-item">
+              <picture>
+                <source srcset="assets/img/portfolio/gmine/gmine-1.webp" type="image/webp">
+                <img src="assets/img/portfolio/gmine/gmine-1.png" alt="GMine: costa e hotbar em fullscreen" class="img-fluid" loading="lazy" width="1280" height="800" decoding="async">
+              </picture>
+              <figcaption data-i18n="case.gmine.cap1">Mundo: costa e hotbar (F11)</figcaption>
+            </figure>
+            <figure class="case-gallery-item">
+              <picture>
+                <source srcset="assets/img/portfolio/gmine/gmine-2.webp" type="image/webp">
+                <img src="assets/img/portfolio/gmine/gmine-2.png" alt="GMine: mesa de crafting 3x3" class="img-fluid" loading="lazy" width="1280" height="800" decoding="async">
+              </picture>
+              <figcaption data-i18n="case.gmine.cap2">Crafting 3×3 na mesa</figcaption>
+            </figure>
+            <figure class="case-gallery-item">
+              <picture>
+                <source srcset="assets/img/portfolio/gmine/gmine-3.webp" type="image/webp">
+                <img src="assets/img/portfolio/gmine/gmine-3.png" alt="GMine: inventário com crafting 2x2" class="img-fluid" loading="lazy" width="1280" height="800" decoding="async">
+              </picture>
+              <figcaption data-i18n="case.gmine.cap3">Inventário com crafting 2×2</figcaption>
+            </figure>
+            <figure class="case-gallery-item">
+              <picture>
+                <source srcset="assets/img/portfolio/gmine/gmine-4.webp" type="image/webp">
+                <img src="assets/img/portfolio/gmine/gmine-4.png" alt="GMine: menu principal em fullscreen" class="img-fluid" loading="lazy" width="1280" height="800" decoding="async">
+              </picture>
+              <figcaption data-i18n="case.gmine.cap4">Menu principal (F11)</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- SITE_FOOTER_START -->
+<footer id="footer" class="footer dark-background">
+  <div class="container">
+    <h3 class="sitename">Gonçalo Garrido</h3>
+    <p data-i18n="footer.thanks">Obrigado pela visita. Dúvidas ou trabalho: página de contactos.</p>
+    <div class="social-links d-flex justify-content-center">
+      <a href="https://github.com/GoncaloGarrido2" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+      <a href="https://play.google.com/store/apps/dev?id=7747928269861211538" target="_blank" rel="noopener" title="Play Store" aria-label="Play Store"><i class="bi bi-google-play"></i></a>
+      <a href="https://www.linkedin.com/in/gon%C3%A7alo-garrido-4301a0269/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      <a href="https://stackoverflow.com/users/11312923/gon%c3%a7alo-garrido" target="_blank" rel="noopener" aria-label="Stack Overflow"><i class="bi bi-stack-overflow"></i></a>
+    </div>
+  </div>
+</footer>
+<!-- SITE_FOOTER_END -->
+
+<a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Topo"><i class="bi bi-arrow-up-short"></i></a>
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/vendor/aos/aos.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

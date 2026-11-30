@@ -96,7 +96,7 @@
     "skills.lang.pt": { en: "Portuguese" },
     "skills.lang.pt.level": { en: "native" },
     "skills.lang.en": { en: "English" },
-    "skills.lang.en.level": { en: "work / bilingual site" },
+    "skills.lang.en.level": { en: "fluent" },
     "resume.edu.badge.degree": { en: "Primary degree" },
     "resume.edu.badge.mobility": { en: "Mobility" },
     "skills.csharp.body": {
@@ -279,6 +279,25 @@
     "case.bookly.result": {
       en: "Complete academic product with public docs, a full-stack portfolio anchor."
     },
+    "case.gmine.title": { en: "GMine" },
+    "case.gmine.tagline": { en: "Voxel game in C++ with OpenGL and SDL2" },
+    "case.gmine.about": {
+      en: "GMine is a C++ voxel game inspired by block sandboxes. The current tip has a menu (singleplayer/multiplayer/options), a procedural chunk world with disk persistence, creative and survival modes, inventory and chests, crafting (2×2 and 3×3 table) and furnace, chat with commands (/give, /tp, /time, /gamemode, and others), a day/night cycle and billboard mobs. Active rendering is OpenGL 4.x; SDL2 handles the window and input (including F11 fullscreen). There is an experimental Vulkan bootstrap that does not yet render the game."
+    },
+    "case.gmine.tech": { en: "C++ · OpenGL · SDL2 · GLAD · GLM · stb_image · SimplexNoise" },
+    "case.gmine.outro": {
+      en: "Personal project in development. The code lives in a private repository. The screenshots below were taken in fullscreen (F11) from the tip running on this VM."
+    },
+    "case.gmine.repo": { en: "Private repository" },
+    "case.gmine.gallery": { en: "Game screenshots (fullscreen)" },
+    "case.gmine.cap1": { en: "World: coast and hotbar (F11)" },
+    "case.gmine.cap2": { en: "3×3 crafting table" },
+    "case.gmine.cap3": { en: "Inventory with 2×2 crafting" },
+    "case.gmine.cap4": { en: "Main menu (F11)" },
+    "proj.gmine.role": {
+      en: "Voxel game in C++ (OpenGL/SDL2): chunk world, inventory, crafting, chat and commands."
+    },
+    "proj.gmine.tech": { en: "C++ · OpenGL · SDL2" },
 
     "recog.title": { en: "Highlights" },
     "recog.intro": {
